@@ -1,0 +1,14 @@
+const ul = document.querySelector('ul');
+ul.innerHTML = ul.innerHTML + "<li>item 5</li>";
+const kard = document.querySelector('div');
+kard.innerHTML = kard.innerHTML + "<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus nesciunt iusto commodi, vitae hic repellendus maiores molestiae fugiat quo.</P>";
+const boxUl = document.querySelector("ul");
+boxUl.insertAdjacentHTML("beforebegin",'<li>Item 0</li>');
+const li = document.querySelector("ul> li:nth-child(3)");
+li.insertAdjacentHTML('afterend', "<li>last chard</li>");
+const div = document.querySelector('div');
+div.insertAdjacentHTML("beforeend",'<h5>The last paragraph</h5');
+const addbox = document.querySelector('ul');
+const adbox = document.createElement("h2");
+adbox.textContent = "My project";
+addbox.appendChild(adbox);
